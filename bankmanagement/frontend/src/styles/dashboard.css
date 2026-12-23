@@ -1,0 +1,19 @@
+.dashboard-page .recent-panel .accounts-table th:nth-child(3),
+.dashboard-page .recent-panel .accounts-table td:nth-child(3) {
+  min-width: 118px;
+}
+
+.dashboard-page .recent-panel .accounts-table th:nth-child(5),
+.dashboard-page .recent-panel .accounts-table td:nth-child(5) {
+  min-width: 90px;
+}
+
+.dashboard-page .recent-panel .accounts-table th:nth-child(7),
+.dashboard-page .recent-panel .accounts-table td:nth-child(7) {
+  min-width: 95px;
+}
+
+.dashboard-page .recent-panel .accounts-table th:last-child,
+.dashboard-page .recent-panel .accounts-table td:last-child {
+  min-width: 95px;
+}
